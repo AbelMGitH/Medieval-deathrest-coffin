@@ -6,8 +6,8 @@
 	<url>https://github.com/HarkonG/Medieval-deathrest-coffin</url>
 	<packageId>Harkon.BiotechAddOn.MedievalDeathrestCoffin</packageId>
 	<supportedVersions>		
-		<li>1.5</li>
 		<li>1.6</li>
+		<li>1.7</li>
 	</supportedVersions>
 	<description>
 	[HRK] Medieval deathrest coffin
